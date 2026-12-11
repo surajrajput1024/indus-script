@@ -1,0 +1,521 @@
+sno,site,cat,year,context_depth,ware,reading
+1,Kodumanal,Kodumanal-TU-PU_001,1985,MEG 3 270 -275,RCBRW,Visākī
+2,Kodumanal,Kodumanal-TU-PU_002,1985,A 1 95,BRW,[ve]ya [வவ]ய
+3,Kodumanal,Kodumanal-TU-PU_003,1985,XF 20 [MX] 5,BRW,campa சம்ப
+4,Kodumanal,Kodumanal-TU-PU_004,1985,XF 20 [MX] 50-55,RCBRW,.paṉ .்பன்
+5,Kodumanal,Kodumanal-TU-PU_005,1985,XF 20 [MX] 50-55,RCBRW,sātana ஸாதந
+6,Kodumanal,Kodumanal-TU-PU_006,1985,XF 20 [MX] 60-65,RCBRW,taṉ தன்
+7,Kodumanal,Kodumanal-TU-PU_007,1985,XF 20 [MX] 110-115,RSW,.va a .வ அ
+8,Kodumanal,Kodumanal-TU-PU_008,1985,XF 20 [MX] 117,BRW,ṉ ataṉ ன் அதன்
+9,Kodumanal,Kodumanal-TU-PU_009,1985,XF 20 [MX] 120-125,RCBRW,ṉ a ன் அ
+10,Kodumanal,Kodumanal-TU-PU_010,1985,XF 20 [MX] 120-125,BRW,ṉ ata ன் அத
+11,Kodumanal,Kodumanal-TU-PU_011,1985,XF 20 [MX] 130-135,RCRW,anta. அந்த.
+12,Kodumanal,Kodumanal-TU-PU_012,1986,XF 18 80-85,BSW,nikama நிகம
+13,Kodumanal,Kodumanal-TU-PU_013,1986,XF 19 5,RSW,vaḷikaṉ வளிகன்
+14,Kodumanal,Kodumanal-TU-PU_014,1986,XF 19 50-55,RCBRW,[pā]ṇāta[n] [்பா]ணாத[ந்]
+15,Kodumanal,Kodumanal-TU-PU_015,1986,XG 18 60-65,BRW,kaṇṇaṉ ataṉ கணணன் அதன்
+16,Kodumanal,Kodumanal-TU-PU_016,1986,XG 19 60-65,RSW,vāruṇīy aka[l] வாருணீய் அக[ல்]
+17,Kodumanal,Kodumanal-TU-PU_017,1986,YZ 39 60-65,RCBRW,tantai vēḷ[ḷa] தந்்த வவள்[ள]
+18,Kodumanal,Kodumanal-TU-PU_018,1986,YZ 39 70-75,RCBRW,kaṉ கன்
+19,Kodumanal,Kodumanal-TU-PU_019,1986,ZA 1 70-75,BRW,[an] [அந்]
+20,Kodumanal,Kodumanal-TU-PU_020,1986,ZB 1 75-80,RSW,.la? .ல?
+21,Kodumanal,Kodumanal-TU-PU_021,1986,ZB 2 70-75,RCBRW,.ṉ .ன்
+22,Kodumanal,Kodumanal-TU-PU_022,1986,ZJ 25 20-25,RSW,.ḻa ami .ழ அமி
+23,Kodumanal,Kodumanal-TU-PU_023,1986,ZJ 25 75-80,RSW,ṟan a றந் அ
+24,Kodumanal,Kodumanal-TU-PU_024,1986,ZJ 25 80-85,RSW,[ṟa]ṉ [ற]ன்
+25,Kodumanal,Kodumanal-TU-PU_025,1986,ZJ 25 80-85,BRW,ṉa[ke] ன[வக]
+26,Kodumanal,Kodumanal-TU-PU_026,1986,ZJ 25 85-90,BRW,a[sa] அ[ஸ]
+27,Kodumanal,Kodumanal-TU-PU_027,1986,ZJ 25 85-90,RCBRW,.ḻi. .ழி.
+28,Kodumanal,Kodumanal-TU-PU_028,1986,ZJ 25 90-95,RSW,cesācā வசஸாசா
+29,Kodumanal,Kodumanal-TU-PU_029,1986,ZJ 25 100-105,BRW,.ṭakāsi .டகாஸி
+30,Kodumanal,Kodumanal-TU-PU_030,1986,ZJ 25 125-130,RSW,an அந்
+31,Kodumanal,Kodumanal-TU-PU_031,1986,ZJ 25 150-155,BRW,[ta]ṉ ataṉ [த]ன் அதன்
+32,Kodumanal,Kodumanal-TU-PU_032,1986,ZJ 26 16,RSW,.a. .அ.
+33,Kodumanal,Kodumanal-TU-PU_033,1986,ZJ 26 15-20,RSW,cātu சாது
+34,Kodumanal,Kodumanal-TU-PU_034,1986,ZJ 26 20,BRW,mpaṉ ம்பன்
+35,Kodumanal,Kodumanal-TU-PU_035,1986,ZJ 26 35-40,RCBRW,[ḷā]a [ளா]அ
+36,Kodumanal,Kodumanal-TU-PU_036,1986,ZJ 26 40-45,RCBRW,.tai .்த
+37,Kodumanal,Kodumanal-TU-PU_037,1986,ZJ 26 50-55,RCBRW,tēvā வதவா
+38,Kodumanal,Kodumanal-TU-PU_038,1986,ZJ 26 60-65,BRW,ṇṭi a ணடி அ
+39,Kodumanal,Kodumanal-TU-PU_039,1986,ZJ 26 60-65,RCBRW,kaṇa கண
+40,Kodumanal,Kodumanal-TU-PU_040,1986,ZJ 26 75-80,BRW,.tti. .ததி.
+41,Kodumanal,Kodumanal-TU-PU_041,1986,ZK 25 75-80,RCBRW,puni புநி
+42,Kodumanal,Kodumanal-TU-PU_042,1986,ZK 25 125,RCBRW,po[ka] வ்பா[க]
+43,Kodumanal,Kodumanal-TU-PU_043,1986,ZK 25 125-130,BRW,.kuviri an .குவிாி அந்
+44,Kodumanal,Kodumanal-TU-PU_044,1986,ZK 25 130-135,RCBRW,antavaṉ ataṉ அந்தவன் அதன்
+45,Kodumanal,Kodumanal-TU-PU_045,1986,ZK 25 140-145,BRW,mi. மி.
+46,Kodumanal,Kodumanal-TU-PU_046,1986,ZK 25 155-160,BRW,a அ
+47,Kodumanal,Kodumanal-TU-PU_047,1986,ZK 25 160-165,RSW,māki campa. மாகி சம்ப.
+48,Kodumanal,Kodumanal-TU-PU_048,1986,ZK 25 160-165,BRW,.ṇ .ண
+49,Kodumanal,Kodumanal-TU-PU_049,1986,ZK 25 160-165,BRW,māsāpāka மாஸா்பாக.
+50,Kodumanal,Kodumanal-TU-PU_050,1986,ZK 25 160-165,RCBRW,paṇṇaṉ ்பணணன்
+51,Kodumanal,Kodumanal-TU-PU_051,1986,ZK 25 170-175,RSW,ṉti ன் தி
+52,Kodumanal,Kodumanal-TU-PU_052,1986,ZK 25 175 -180,RCBRW,sātantai antavaṉ ஸாதந்்த
+53,Kodumanal,Kodumanal-TU-PU_053,1986,ZK 26 85-90,RSW,[ṉ] toya [ன்] வதாய
+54,Kodumanal,Kodumanal-TU-PU_054,1986,ZK 26 95-100,RSW,[.yamakava.ka] [.யமகவ.க]
+55,Kodumanal,Kodumanal-TU-PU_055,1986,ZK 26 105-110,BRW,kū antaiy
+56,Kodumanal,Kodumanal-TU-PU_056,1986,ZK 26 115-120,BRW,ṉ ன்
+57,Kodumanal,Kodumanal-TU-PU_057,1986,ZK 26 120-125,BRW,yaṉ sā. யன் ஸா.
+58,Kodumanal,Kodumanal-TU-PU_058,1986,ZK 26 140-145,RSW,.lasa .லஸ
+59,Kodumanal,Kodumanal-TU-PU_059,1986,ZK 26 170-175,BRW,sā. ஸா.
+60,Kodumanal,Kodumanal-TU-PU_060,1986,ZK 26 200-205,BRW,. toṭata. .வதாடத.
+61,Kodumanal,Kodumanal-TU-PU_061,1989,D 28 50-55,RCBRW,.sālai. .ஸா்ல.
+62,Kodumanal,Kodumanal-TU-PU_062,1989,E 29 15,BRW,taṉ தன்
+63,Kodumanal,Kodumanal-TU-PU_063,1989,E 29 20-25,RCBRW,cātaṉ சாதன்
+64,Kodumanal,Kodumanal-TU-PU_064,1989,ZK 24 40,BRW,a அ
+65,Kodumanal,Kodumanal-TU-PU_065,1989,ZK 24 55-60,RCBRW,peṟa antava வ்பற அந்தவ
+66,Kodumanal,Kodumanal-TU-PU_066,1989,ZL 24 25-30,RSW,.ata .அத
+67,Kodumanal,Kodumanal-TU-PU_067,1989,ZL 24 50-55,RSW,.tā .தா
+68,Kodumanal,Kodumanal-TU-PU_068,1989,ZL 24 78,RCBRW,.[ntai] .[ந்்த]
+69,Kodumanal,Kodumanal-TU-PU_069,1989,ZL 24 80-85,RCBRW,[va] [வ]
+70,Kodumanal,Kodumanal-TU-PU_070,1989,ZL 24 94,BRW,.ṉ .ன்
+71,Kodumanal,Kodumanal-TU-PU_071,1989,ZL 24 100-105,RSW,ata அத
+72,Kodumanal,Kodumanal-TU-PU_072,1989,ZL 24 120-125,RCBRW,tāka தாக
+73,Kodumanal,Kodumanal-TU-PU_073,1989,ZL 24 170-175,BRW,.ṉsū. .ன் ஸு.
+74,Kodumanal,Kodumanal-TU-PU_074,1989,ZL 25 5,BRW,.ṟaṉ .றன்
+75,Kodumanal,Kodumanal-TU-PU_075,1989,ZL 25 25,RCBRW,sasa ஸஸ.
+76,Kodumanal,Kodumanal-TU-PU_076,1989,ZL 25 35-40,BRW,ṉ ன்
+78,Kodumanal,Kodumanal-TU-PU_078,1989,ZL 25 85-90,RSW,tiy திய்
+79,Kodumanal,Kodumanal-TU-PU_079,1989,ZL 25 100-105,BRW,.tai .்த
+81,Kodumanal,Kodumanal-TU-PU_081,1989,ZL 25 120-125,BRW,yā ? யா ?
+82,Kodumanal,Kodumanal-TU-PU_082,1989,ZL 25 125-130,BRW,campaṉ ku[va] சம்பன் கு[வ]
+84,Kodumanal,Kodumanal-TU-PU_084,1989,ZL 25 135-140,BRW,lanta u லந்த உ
+85,Kodumanal,Kodumanal-TU-PU_085,1989,ZL 25 155-160,BRW,n[re] ந்[வெ]
+86,Kodumanal,Kodumanal-TU-PU_086,1989,ZL 42 45-50,BRW,[va]ḷka [வ]ளக
+87,Kodumanal,Kodumanal-TU-PU_087,1989,ZL 42 55-60,RCBRW,[ta] a [த] அ
+88,Kodumanal,Kodumanal-TU-PU_088,1989,ZL 42 60-65,RCBRW,[ṉ a]ta [ன் அ]த
+89,Kodumanal,Kodumanal-TU-PU_089,1989,ZL 42 75-80,RSW,ta த
+90,Kodumanal,Kodumanal-TU-PU_090,1989,ZL 42 85-90,RCBRW,ntai ந்்த
+91,Kodumanal,Kodumanal-TU-PU_091,1989,ZL 42 110-115,BRW,.sa. .ஸ.
+92,Kodumanal,Kodumanal-TU-PU_092,1989,ZL 42 135-140,BRW,.ntai .ந்்த
+93,Kodumanal,Kodumanal-TU-PU_093,1989,ZL 42 145-150,RSW,cuḻantai ti சுழந்்த தி
+94,Kodumanal,Kodumanal-TU-PU_094,1989,ZL 42 155-160,BRW,kōṉ வகான்
+95,Kodumanal,Kodumanal-TU-PU_095,1989,ZL 42 170-175,RCBRW,ṇ[ṇ] ண[ண]
+96,Kodumanal,Kodumanal-TU-PU_096,1989,ZL 42 170-175,RCBRW,kōve ? வகாவவ?
+97,Kodumanal,Kodumanal-TU-PU_097,1989,ZL 42 180-185,RSW,ṇṉ ணன்
+98,Kodumanal,Kodumanal-TU-PU_098,1989,ZL 42 185-190,RSW,[i]y taṇ veṇ
+99,Kodumanal,Kodumanal-TU-PU_099,1989,ZL 43 20-25,BRW,tai. ்த.
+100,Kodumanal,Kodumanal-TU-PU_100,1989,ZL 43 20-25,BRW,.ḍ a .ட அ.
+101,Kodumanal,Kodumanal-TU-PU_101,1989,ZL 43 40-45,RSW,ya ய
+102,Kodumanal,Kodumanal-TU-PU_102,1989,ZL 43 40-45,BRW,.an .அந்
+103,Kodumanal,Kodumanal-TU-PU_103,1989,ZL 43 55-60,RSW,.ṉ .ன்
+104,Kodumanal,Kodumanal-TU-PU_104,1989,ZL 43 75-80,RCBRW,tavaṉ தவன்
+105,Kodumanal,Kodumanal-TU-PU_105,1989,ZL 43 90-95,RCBRW,rasu ெஸு
+106,Kodumanal,Kodumanal-TU-PU_106,1989,ZL 43 95-100,BRW,ta.. த..
+107,Kodumanal,Kodumanal-TU-PU_107,1989,ZL 43 130-135,BRW,.ṉ .ன்
+108,Kodumanal,Kodumanal-TU-PU_108,1989,ZL 43 140-145,BRW,.ṇaṉ .ணன்
+109,Kodumanal,Kodumanal-TU-PU_109,1989,ZL 43 145-150,BRW,tāta தாத
+110,Kodumanal,Kodumanal-TU-PU_110,1989,ZL 43 150-155,BRW,antiyānā அந்தியாநா
+111,Kodumanal,Kodumanal-TU-PU_111,1989,ZL 43 165-170,BRW,i[laka] இ[லக]
+112,Kodumanal,Kodumanal-TU-PU_112,1989,ZL 43 170-175,BRW,vaṉ mulaṉ mu வன் முலன் மு
+113,Kodumanal,Kodumanal-TU-PU_113,1989,ZL 44 50-55,BRW,to வதா
+114,Kodumanal,Kodumanal-TU-PU_114,1989,ZL 44 55-60,RSW,a[tu] அ[து]
+115,Kodumanal,Kodumanal-TU-PU_115,1989,ZL 44 60-65,BRW,ku கு
+116,Kodumanal,Kodumanal-TU-PU_116,1989,ZL 44 80-85,BRW,.ku. .கு.
+117,Kodumanal,Kodumanal-TU-PU_117,1989,ZL 44 150-155,RCBRW,ne வந
+118,Kodumanal,Kodumanal-TU-PU_118,1989,ZL 44 185 -190,RSW,ṉ ன்
+119,Kodumanal,Kodumanal-TU-PU_119,1989,ZM 42 30-35,RCBRW,ka. க.
+120,Kodumanal,Kodumanal-TU-PU_120,1989,ZM 42 50-55,BRW,.[kan] .[கந்]
+121,Kodumanal,Kodumanal-TU-PU_121,1989,ZM 42 65-70,BRW,tapacu? த்பசு?
+122,Kodumanal,Kodumanal-TU-PU_122,1989,ZM 42 70-75,BRW,a. அ.
+123,Kodumanal,Kodumanal-TU-PU_123,1989,ZM 42 90-95,BRW,.mpa .ம்ப
+124,Kodumanal,Kodumanal-TU-PU_124,1989,ZM 42 105-110,BRW,ataṉ அதன்
+125,Kodumanal,Kodumanal-TU-PU_125,1989,ZM 42 115-120,BRW,ṉ ன்
+127,Kodumanal,Kodumanal-TU-PU_127,1989,ZM 42 120-125,RCBRW,pā. ்பா.
+128,Kodumanal,Kodumanal-TU-PU_128,1989,ZM 43 60-65,BRW,.ṉ a .ன் அ
+129,Kodumanal,Kodumanal-TU-PU_129,1989,ZM 43 90-95,BRW,.ata .அத
+130,Kodumanal,Kodumanal-TU-PU_130,1989,ZM 43 125-130,RCBRW,cāta சாத
+131,Kodumanal,Kodumanal-TU-PU_131,1989,ZM 43 165-170,RCBRW,ta[ṉ]ka த[ன்] க
+132,Kodumanal,Kodumanal-TU-PU_132,1989,ZM 44 5,RCBRW,[ya]ti [ய]தி
+133,Kodumanal,Kodumanal-TU-PU_133,1989,ZM 44 15,BRW,.ta .த
+134,Kodumanal,Kodumanal-TU-PU_134,1989,ZM 44 15,BRW,mpaṉ ம்பன்
+135,Kodumanal,Kodumanal-TU-PU_135,1989,ZM 44 15-20,BRW,putaṉ புதன்
+136,Kodumanal,Kodumanal-TU-PU_136,1989,ZM 44 28,RSW,tita[ra]ṉ தித[ெ]ன்
+137,Kodumanal,Kodumanal-TU-PU_137,1989,ZM 44 105-110,RCBRW,ṇu ணு
+138,Kodumanal,Kodumanal-TU-PU_138,1989,ZM 44 105-110,RCBRW,[a]ta [அ]த
+139,Kodumanal,Kodumanal-TU-PU_139,1989,ZN 43 120-125,RCBRW,taṉ தன்
+140,Kodumanal,Kodumanal-TU-PU_140,1989,ZN 43 145-150,BRW,saṉ. ஸன்.
+141,Kodumanal,Kodumanal-TU-PU_141,1990,XJ 34 68,BRW,sātan. ஸாதந்.
+142,Kodumanal,Kodumanal-TU-PU_142,1990,XJ 34 90 pit,RCBRW,santātaṉ ஸந்தாதன்
+143,Kodumanal,Kodumanal-TU-PU_143,1990,ZL 46 90-95,BRW,naṉ te நன் வத
+144,Kodumanal,Kodumanal-TU-PU_144,1990,ZL 46 145-150,RCBRW,valasapesā வலஸவ்பஸா
+145,Kodumanal,Kodumanal-TU-PU_145,1990,ZL 46 155-160,RSW,Ilākipā இலாகி்பா
+146,Kodumanal,Kodumanal-TU-PU_146,1990,ZL 47 30-35,BRW,tava தவ
+147,Kodumanal,Kodumanal-TU-PU_147,1990,ZL 47 70,BRW,likaṉ லிகன்
+148,Kodumanal,Kodumanal-TU-PU_148,1990,ZM 45 5,BRW,tata தத
+149,Kodumanal,Kodumanal-TU-PU_149,1990,ZM 46 40-45,BRW,likaṉ லிகன்
+150,Kodumanal,Kodumanal-TU-PU_150,1990,ZM 46 65-70,BRW,.suta .ஸுத
+151,Kodumanal,Kodumanal-TU-PU_151,1990,ZM 46 65-70,BRW,neṭuṅ ? வநடுங்?
+152,Kodumanal,Kodumanal-TU-PU_152,1990,ZM 46 125-130,BRW,.vira .விெ
+154,Kodumanal,Kodumanal-TU-PU_154,1990,ZM 46 145-150,RCBRW,laṉ லன்
+155,Kodumanal,Kodumanal-TU-PU_155,1990,ZM 46 145-150,BRW,kuviraṉ atan குவிென் அதன்
+156,Kodumanal,Kodumanal-TU-PU_156,1990,ZM 46 150-155,RCBRW,erivu. எாிவு.
+157,Kodumanal,Kodumanal-TU-PU_157,1990,ZM 47 80-85,RSW,tanva? தந்வ?
+158,Kodumanal,Kodumanal-TU-PU_158,1990,ZN 47 115-120,RSW,tai ven ்த வவந்
+159,Kodumanal,Kodumanal-TU-PU_159,1990,ZN 47 125-130,BRW,māma[na] மாம[ந]
+160,Kodumanal,Kodumanal-TU-PU_160,1990,ZN 47 133,RCBRW,ataṉ asaṭa[ṉ] அதன் அஸட[ன்]
+161,Kodumanal,Kodumanal-TU-PU_161,1990,ZT 47 70-75,BRW,.[ṟ]van .[ற]வந்
+162,Kodumanal,Kodumanal-TU-PU_162,1990,ZU 47 35-40,BRW,sa. ஸ.
+163,Kodumanal,Kodumanal-TU-PU_163,2012,ZD10 0-5,RW,ma[ta] மா[த]
+164,Kodumanal,Kodumanal-TU-PU_164,2012,ZD10 45204,BRW,mātaṉ[ka] மாததன்[க]
+165,Kodumanal,Kodumanal-TU-PU_165,2012,ZD10 42278,BSW,.saṉ .ஸன்
+166,Kodumanal,Kodumanal-TU-PU_166,2012,ZD10 20-25,BRW,pansa ்பந்ஸ
+167,Kodumanal,Kodumanal-TU-PU_167,2012,ZD10 25-30,RCBRW,ṉ ன்
+168,Kodumanal,Kodumanal-TU-PU_168,2012,ZD10 30-35,BRW,silikaṉsī ஸிலிகன்ஸு
+169,Kodumanal,Kodumanal-TU-PU_169,2012,ZD10 30-35,BRW,[ma]ta [ம]த
+170,Kodumanal,Kodumanal-TU-PU_170,2012,ZD10 40-45,BRW,ma ம
+171,Kodumanal,Kodumanal-TU-PU_171,2012,ZD10 40-45,RW,sa ஸ
+172,Kodumanal,Kodumanal-TU-PU_172,2012,ZD10 45-50,BRW,[sa] [ஸ]
+173,Kodumanal,Kodumanal-TU-PU_173,2012,ZD10 45-50,BRW,sake ஸவக
+174,Kodumanal,Kodumanal-TU-PU_174,2012,ZD10 60-65,BRW,ta த
+175,Kodumanal,Kodumanal-TU-PU_175,2012,ZD10 65-70,BRW,patai ்ப்த
+176,Kodumanal,Kodumanal-TU-PU_176,2012,ZD10 80-85 Pit,RCBRW,varaṉsātaṉ வென்ஸாதன்
+177,Kodumanal,Kodumanal-TU-PU_177,2012,ZD10 90-95,RCBRW,tu து
+178,Kodumanal,Kodumanal-TU-PU_178,2012,ZD10 100-105,RW,sa. ஸ.
+179,Kodumanal,Kodumanal-TU-PU_179,2012,ZD10 100-105,BRW,sāpā ஸா்பா
+180,Kodumanal,Kodumanal-TU-PU_180,2012,ZD9 15-20,BRW,sa ஸ
+181,Kodumanal,Kodumanal-TU-PU_181,2012,ZD9 15-20,RW,maṉ மன்
+182,Kodumanal,Kodumanal-TU-PU_182,2012,ZD9 20-25,RCBRW,pākaṉ ்பாகன்
+183,Kodumanal,Kodumanal-TU-PU_183,2012,ZD9 35-40,BRW,cama சம
+184,Kodumanal,Kodumanal-TU-PU_184,2012,ZD9 40-45,BSW,ca. ச.
+185,Kodumanal,Kodumanal-TU-PU_185,2012,ZD9 45-50,BRW,coṟa வசாற
+186,Kodumanal,Kodumanal-TU-PU_186,2012,ZD9 45-50,BRW,[ri] [ாி]
+187,Kodumanal,Kodumanal-TU-PU_187,2012,ZD9 55-60,BRW,[ti]. [தி].
+188,Kodumanal,Kodumanal-TU-PU_188,2012,ZD9 55-60,RW,va வ
+189,Kodumanal,Kodumanal-TU-PU_189,2012,ZD9 60-65,BW,ta த
+190,Kodumanal,Kodumanal-TU-PU_190,2012,ZD9 60-65,BRW,ṉi னி
+191,Kodumanal,Kodumanal-TU-PU_191,2012,ZD9 60-65,BRW,aṉ அன்
+192,Kodumanal,Kodumanal-TU-PU_192,2012,ZD9 70-75,BRW,cata சத
+193,Kodumanal,Kodumanal-TU-PU_193,2012,ZD9 90-95,RCRW,sīma ஸும
+194,Kodumanal,Kodumanal-TU-PU_194,2012,ZD9 95-100,BRW,ṉ. ன்.
+195,Kodumanal,Kodumanal-TU-PU_195,2012,ZD9 95-100,RCBRW,nati நதி
+196,Kodumanal,Kodumanal-TU-PU_196,2012,ZD9 95-100,RCBRW,[ma]ku [ம]கு
+197,Kodumanal,Kodumanal-TU-PU_197,2012,ZD9 100-105,BRW,vi. வி.
+198,Kodumanal,Kodumanal-TU-PU_198,2012,ZD9 100-105 Pit,RCBRW,[n]ri. [ந்]ாி.
+199,Kodumanal,Kodumanal-TU-PU_199,2012,ZD9 110-115,BRW,sa[ma] ஸ[ம]
+200,Kodumanal,Kodumanal-TU-PU_200,2012,ZD9 110-115,RW,.tu. .து.
+201,Kodumanal,Kodumanal-TU-PU_201,2012,ZE10 15-20,RCW,campaṉ சம்ப[ன்]
+202,Kodumanal,Kodumanal-TU-PU_202,2012,ZE10 15-20,BRW,.sa .ஸ
+203,Kodumanal,Kodumanal-TU-PU_203,2012,ZE10 15-20,BSW,ta த
+204,Kodumanal,Kodumanal-TU-PU_204,2012,ZE10 25-30,RCBRW,taca தச
+205,Kodumanal,Kodumanal-TU-PU_205,2012,ZE10 25-30,BSW,[a] [அ]
+206,Kodumanal,Kodumanal-TU-PU_206,2012,ZE10 30-35,BRW,Capāmakatai
+207,Kodumanal,Kodumanal-TU-PU_207,2012,ZE10 30-35,BRW,[v]ēḷ [வவ]ள்
+208,Kodumanal,Kodumanal-TU-PU_208,2012,ZE10 30-35,BRW,.tai .்த
+209,Kodumanal,Kodumanal-TU-PU_209,2012,ZE10 35-40,BSW,a அ
+210,Kodumanal,Kodumanal-TU-PU_210,2012,ZE10 40-45,RCBRW,sa ஸ
+211,Kodumanal,Kodumanal-TU-PU_211,2012,ZE10 40-45,BRW,mā மா
+212,Kodumanal,Kodumanal-TU-PU_212,2012,ZE10 45-50,RW,.ṉ .ன்
+213,Kodumanal,Kodumanal-TU-PU_213,2012,ZE10 45-50,BRW,[tta]ya [தத]ய
+214,Kodumanal,Kodumanal-TU-PU_214,2012,ZE10 45-50,RCBRW,[sa]m [ஸ]ம
+215,Kodumanal,Kodumanal-TU-PU_215,2012,ZE10 45-50,BRW,ma[ṉ] ம[ன்]
+216,Kodumanal,Kodumanal-TU-PU_216,2012,ZE10 50-55,BSW,.sīca .ஸுச
+217,Kodumanal,Kodumanal-TU-PU_217,2012,ZE10 50-55,RCBRW,aṟa அற
+218,Kodumanal,Kodumanal-TU-PU_218,2012,ZE10 55-60,BRW,mā மா
+219,Kodumanal,Kodumanal-TU-PU_219,2012,ZE10 55-60,RCBRW,[ma]na [ம]ந
+220,Kodumanal,Kodumanal-TU-PU_220,2012,ZE10 55-60,RCBRW,ṉ[ve] ன்[வவ]
+221,Kodumanal,Kodumanal-TU-PU_221,2012,ZE10 60-65,RCBRW,santuva[ṉ] ஸந்துவ[ன்]
+222,Kodumanal,Kodumanal-TU-PU_222,2012,ZE10 60-65,RCBRW,mu மு
+223,Kodumanal,Kodumanal-TU-PU_223,2012,ZE10 60-65,RW,[masa] [மஸ]
+224,Kodumanal,Kodumanal-TU-PU_224,2012,ZE10 60-65,RCBRW,ṉtai ன்்த
+225,Kodumanal,Kodumanal-TU-PU_225,2012,ZE10 60-65,RCBRW,kuṇa[m] குண[ம]
+226,Kodumanal,Kodumanal-TU-PU_226,2012,ZE10 60-65,BRW,.saṉ .ஸன்
+227,Kodumanal,Kodumanal-TU-PU_227,2012,ZE10 60-65,RW,[ni]tantamā [நி]தந்தமா
+228,Kodumanal,Kodumanal-TU-PU_228,2012,ZE10 60-65,BRW,tapata த்பத
+229,Kodumanal,Kodumanal-TU-PU_229,2012,ZE10 70-75,RCRW,ūrāṇṉ ஊொணன்
+230,Kodumanal,Kodumanal-TU-PU_230,2012,ZE10 80-85,RW,periyaṉsātaṉ வ்பாியன் ஸாதன்
+231,Kodumanal,Kodumanal-TU-PU_231,2012,ZE10 80-85,BRW,m.ma.? ம.ம.?
+232,Kodumanal,Kodumanal-TU-PU_232,2012,ZE10 85-90,BRW,mā[yā] மா[யா]
+233,Kodumanal,Kodumanal-TU-PU_233,2012,ZE10 85-90,BRW,va[ra] வ[ெ]
+234,Kodumanal,Kodumanal-TU-PU_234,2012,ZE10 85-90,BRW,[tisa] [திஸ]
+235,Kodumanal,Kodumanal-TU-PU_235,2012,ZE10 95-100,BRW,naṉ நன்
+236,Kodumanal,Kodumanal-TU-PU_236,2012,ZE10 95-100,RCBRW,kaṉ கன்
+237,Kodumanal,Kodumanal-TU-PU_237,2012,ZE10 95-100,BRW,ṉ ன்
+238,Kodumanal,Kodumanal-TU-PU_238,2012,ZE10 95-100,BRW,tāvaṉ தாவன்
+239,Kodumanal,Kodumanal-TU-PU_239,2012,ZE10 100,RW,campaṉ sumanaṉ சம்பன் ஸுமநன்
+240,Kodumanal,Kodumanal-TU-PU_240,2012,ZE10 100-105,RW,[ma]taṉ [ம]தன்
+241,Kodumanal,Kodumanal-TU-PU_241,2012,ZE10 110 Pit,BW,calai ச்ல
+242,Kodumanal,Kodumanal-TU-PU_242,2012,ZE10 115 Pit,RW,ntai ந்்த
+243,Kodumanal,Kodumanal-TU-PU_243,2012,ZE10 115 Pit,BRW,[ma]n. [ம]ந்.
+244,Kodumanal,Kodumanal-TU-PU_244,2012,ZE9 45204,RW,kan கந்
+245,Kodumanal,Kodumanal-TU-PU_245,2012,ZE9 15-20,BRW,mma மம
+246,Kodumanal,Kodumanal-TU-PU_246,2012,ZE9 20-25,BRW,ca ச
+247,Kodumanal,Kodumanal-TU-PU_247,2012,ZE9 25-30,RW,ṉā ன் ஆ
+248,Kodumanal,Kodumanal-TU-PU_248,2012,ZE9 25-30,BRW,mata மத
+249,Kodumanal,Kodumanal-TU-PU_249,2012,ZE9 25-30,RCBRW,[apa] [அ்ப]
+250,Kodumanal,Kodumanal-TU-PU_250,2012,ZE9 25-30,BRW,.ta. .த.
+251,Kodumanal,Kodumanal-TU-PU_251,2012,ZE9 25-30,RW,ma ம
+252,Kodumanal,Kodumanal-TU-PU_252,2012,ZE9 25-30,BRW,ya ய
+253,Kodumanal,Kodumanal-TU-PU_253,2012,ZE9 30-35,BRW,.tai. .்த.
+254,Kodumanal,Kodumanal-TU-PU_254,2012,ZE9 30-35,BRW,naṉ நன்
+255,Kodumanal,Kodumanal-TU-PU_255,2012,ZE9 30-35,RW,samā. ஸமா.
+256,Kodumanal,Kodumanal-TU-PU_256,2012,ZE9 35-40,BRW,ka க.
+257,Kodumanal,Kodumanal-TU-PU_257,2012,ZE9 35-40,RCBRW,nṉ ந்ன்
+258,Kodumanal,Kodumanal-TU-PU_258,2012,ZE9 35-40,BRW,.sa .ஸ
+259,Kodumanal,Kodumanal-TU-PU_259,2012,ZE9 35-40,RCBRW,sīmanaṉ ஸுமநன்
+260,Kodumanal,Kodumanal-TU-PU_260,2012,ZE9 35-40,RW,ca ச
+261,Kodumanal,Kodumanal-TU-PU_261,2012,ZE9 40-45,RCW,.ṉ .ன்
+262,Kodumanal,Kodumanal-TU-PU_262,2012,ZE9 40-45,RCBRW,.ṉ .ன்
+263,Kodumanal,Kodumanal-TU-PU_263,2012,ZE9 45-50,RCBRW,[ta]vaṉ [த]வன்
+264,Kodumanal,Kodumanal-TU-PU_264,2012,ZE9 45-50,RCBRW,ṇ ண
+265,Kodumanal,Kodumanal-TU-PU_265,2012,ZE9 50-55,BRW,[saka] [ஸக]
+266,Kodumanal,Kodumanal-TU-PU_266,2012,ZE9 50-55,RCBRW,sa ஸ
+267,Kodumanal,Kodumanal-TU-PU_267,2012,ZE9 55-60,RCBRW,tisasaṉ திஸஸன்
+268,Kodumanal,Kodumanal-TU-PU_268,2012,ZE9 55-60,RCBRW,sa ஸ
+269,Kodumanal,Kodumanal-TU-PU_269,2012,ZE9 55-60,RW,pa ்ப
+270,Kodumanal,Kodumanal-TU-PU_270,2012,ZE9 55-60,BSW,tara தெ
+271,Kodumanal,Kodumanal-TU-PU_271,2012,ZE9 55-60,BRW,.ṉ[sa]ta .ன்[ஸ]த
+272,Kodumanal,Kodumanal-TU-PU_272,2012,ZE9 60-65,RCBRW,poka வ்பாக
+273,Kodumanal,Kodumanal-TU-PU_273,2012,ZE9 65-70,RCBRW,sa ஸ
+274,Kodumanal,Kodumanal-TU-PU_274,2012,ZE9 70-75,RW,[ṉ]ta[ru] [ன்]த[ரு]
+275,Kodumanal,Kodumanal-TU-PU_275,2012,ZE9 75-80,BSW,ta த
+276,Kodumanal,Kodumanal-TU-PU_276,2012,ZE9 75-80,RW,sa ஸ
+277,Kodumanal,Kodumanal-TU-PU_277,2012,ZE9 75-80,BRW,kan கன்
+278,Kodumanal,Kodumanal-TU-PU_278,2012,ZE9 80-85,RCW,pakaṉsai ்பகன்்ஸ
+279,Kodumanal,Kodumanal-TU-PU_279,2012,ZE9 90-95,BRW,pāta ்பாத
+280,Kodumanal,Kodumanal-TU-PU_280,2012,ZE9 95-100,RCBRW,natā நதா
+281,Kodumanal,Kodumanal-TU-PU_281,2012,ZE9 95-100,BRW,ma ம
+282,Kodumanal,Kodumanal-TU-PU_282,2012,ZE9 95-100,BRW,[pa]natai [்ப]ந்த
+283,Kodumanal,Kodumanal-TU-PU_283,2012,ZE9 95-100,RCBRW,cam. சம.
+284,Kodumanal,Kodumanal-TU-PU_284,2012,ZE9 100-105,RCBRW,nṉta ந்ன்த
+285,Kodumanal,Kodumanal-TU-PU_285,2012,ZE9 100-105,RW,raṉ. ென்.
+286,Kodumanal,Kodumanal-TU-PU_286,2012,ZE9 100-115 Pit,RCBRW,vi வி
+287,Kodumanal,Kodumanal-TU-PU_287,2012,ZE9 110-115,BRW,ṉcam ன்சம
+288,Kodumanal,Kodumanal-TU-PU_288,2012,ZE9 110-115 Pit,RCBRW,cam. சம.
+289,Kodumanal,Kodumanal-TU-PU_289,2012,ZE9 110-115,BRW,.patā .்பதா
+290,Kodumanal,Kodumanal-TU-PU_290,2012,ZE9 110-115,BRW,.mpaṉ .ம்பன்
+291,Kodumanal,Kodumanal-TU-PU_291,2013,ZC 9 80-85,BRW,makantai[ca] மகந்்த[ச]
+292,Kodumanal,Kodumanal-TU-PU_292,2013,ZC10 *******,BRW,ma. ம.
+293,Kodumanal,Kodumanal-TU-PU_293,2013,ZC10 15-20,RCBRW,[ṉ] cam [ன்] சம
+294,Kodumanal,Kodumanal-TU-PU_294,2013,ZC10 30-35,RCBRW,[ṉ] ca. [ன்] ச.
+295,Kodumanal,Kodumanal-TU-PU_295,2013,ZC10 70-75,RSW,ta a த அ
+296,Kodumanal,Kodumanal-TU-PU_296,2013,ZC9 35-40,BW,.laka. .லக.
+297,Kodumanal,Kodumanal-TU-PU_297,2013,ZC9 35-40,BRW,vaṉ வன்
+298,Kodumanal,Kodumanal-TU-PU_298,2013,ZC9 35-40,RW,Ta த
+299,Kodumanal,Kodumanal-TU-PU_299,2013,ZC9 45-50,BRW,[ca] [ச]
+300,Kodumanal,Kodumanal-TU-PU_300,2013,ZC9 50-55,RCBRW,[cēva] [வசவ]
+301,Kodumanal,Kodumanal-TU-PU_301,2013,ZC9 60-65,RCBRW,.[ṉ] .[ன்]
+302,Kodumanal,Kodumanal-TU-PU_302,2013,ZC9 60-65,BRW,.[pa] .[்ப]
+303,Kodumanal,Kodumanal-TU-PU_303,2013,ZC9 65-70,RCBRW,..a. ..அ.
+304,Kodumanal,Kodumanal-TU-PU_304,2013,ZC9 75-80,RCBRW,sa ஸ
+305,Kodumanal,Kodumanal-TU-PU_305,2013,ZC9 80-85,RSW,[ḻi] ki[n] [ழி] கி[ந்]
+306,Kodumanal,Kodumanal-TU-PU_306,2013,ZC9 90-95,RW,tai ்த
+307,Kodumanal,Kodumanal-TU-PU_307,2013,ZC9 90-95,BRW,ḷā ளா
+308,Kodumanal,Kodumanal-TU-PU_308,2013,ZC9 110 Pit 2-,RW,.[ca] .[ச]
+309,Kodumanal,Kodumanal-TU-PU_309,2013,ZD20 25-30,RCBRW,.rāṉ .ொன்
+310,Kodumanal,Kodumanal-TU-PU_310,2013,ZD20 25-30,RSW,.[ta] .[த]
+311,Kodumanal,Kodumanal-TU-PU_311,2013,ZD20 30-35,BRW,ta த
+312,Kodumanal,Kodumanal-TU-PU_312,2013,ZD20 40-45,BRW,..ṉ. ..ன்.
+313,Kodumanal,Kodumanal-TU-PU_313,2013,ZD20 60-65,BRW,[a] [அ]
+314,Kodumanal,Kodumanal-TU-PU_314,2013,ZD20 85-90,BRW,[raṉ] [ென்]
+316,Kodumanal,Kodumanal-TU-PU_316,2013,ZD20 95-100,BRW,tāva[n] தாவ[ந்]
+317,Kodumanal,Kodumanal-TU-PU_317,2013,ZD20 95-100,BRW,ṉ ன்
+318,Kodumanal,Kodumanal-TU-PU_318,2013,ZD20 95-100,BRW,..[ta] ..[த]
+319,Kodumanal,Kodumanal-TU-PU_319,2013,ZD20 95-100,RCBRW,tara தெ
+320,Kodumanal,Kodumanal-TU-PU_320,2013,ZD20 95-100,BRW,ta va
+321,Kodumanal,Kodumanal-TU-PU_321,2013,ZD20 95-100,BRW,ḷi ளி
+322,Kodumanal,Kodumanal-TU-PU_322,2013,ZD20 95-100,BRW,[ataiyṉ] [அ்தய்ன்]
+323,Kodumanal,Kodumanal-TU-PU_323,2013,ZD20 95-100,BRW,ta த
+324,Kodumanal,Kodumanal-TU-PU_324,2013,ZD20 95-100,BSW,[namana] [நமந]
+325,Kodumanal,Kodumanal-TU-PU_325,2013,ZD20 130-135,BRW,.ṉtai .ன்்த
+326,Kodumanal,Kodumanal-TU-PU_326,2013,ZD20 130-135,BRW,.cā[ta] .சா[த]
+327,Kodumanal,Kodumanal-TU-PU_327,2013,ZD21 0-10,BRW,[ni].. [நி]..
+328,Kodumanal,Kodumanal-TU-PU_328,2013,ZD21 15-20,BRW,pāvapa. ்பாவ்ப.
+329,Kodumanal,Kodumanal-TU-PU_329,2013,ZD21 30-35,BSW,paṉṉaaṉ
+330,Kodumanal,Kodumanal-TU-PU_330,2013,ZD21 35-40,BRW,ma ம
+331,Kodumanal,Kodumanal-TU-PU_331,2013,ZD21 35-40,BRW,pa ்ப
+332,Kodumanal,Kodumanal-TU-PU_332,2013,ZD21 35-40,RSW,[ṉ] [ன்]
+333,Kodumanal,Kodumanal-TU-PU_333,2013,ZD21 35-40,BRW,[sa] [ஸ]
+334,Kodumanal,Kodumanal-TU-PU_334,2013,ZD21 35-40,RCBRW,[nē]ya [வந]ய
+335,Kodumanal,Kodumanal-TU-PU_335,2013,ZD21 40-45,BRW,vīrāṉ வீொன்
+336,Kodumanal,Kodumanal-TU-PU_336,2013,ZD21 40-45,BRW,.ta. .த.
+337,Kodumanal,Kodumanal-TU-PU_337,2013,ZD21 40-45,RCBRW,.naṉ .நன்
+338,Kodumanal,Kodumanal-TU-PU_338,2013,ZD21 40-45,BRW,[va] [வ]
+339,Kodumanal,Kodumanal-TU-PU_339,2013,ZD21 40-45,RCRSW,ṇ ண
+340,Kodumanal,Kodumanal-TU-PU_340,2013,ZD21 40-45,BRW,.y .ய்
+341,Kodumanal,Kodumanal-TU-PU_341,2013,ZD21 50-55,BRW,ūrai ஊ்ெ
+342,Kodumanal,Kodumanal-TU-PU_342,2013,ZD21 65-70,BRW,.ta .த
+343,Kodumanal,Kodumanal-TU-PU_343,2013,ZD21 65-70,BRW,[si] [ஸி]
+344,Kodumanal,Kodumanal-TU-PU_344,2013,ZD21 70-75,BRW,maḷaṉ மளன்
+345,Kodumanal,Kodumanal-TU-PU_345,2013,ZD21 80-85,BRW,a[ta][ṉ] அ[த][ன்]
+346,Kodumanal,Kodumanal-TU-PU_346,2013,ZD21 80-85,RCBRW,ṉ kaṇ ன் கண
+347,Kodumanal,Kodumanal-TU-PU_347,2013,ZD21 110-115,BRW,[va] [வ]
+348,Kodumanal,Kodumanal-TU-PU_348,2013,ZD21 110-115,BRW,kō[va] வகா[வ]
+349,Kodumanal,Kodumanal-TU-PU_349,2013,ZD21 110-115,BRW,[ṇ]ṇaṉ [ண]ணன்
+350,Kodumanal,Kodumanal-TU-PU_350,2013,ZD21 145-150,BW,..tē rō[ca] ..வத வொ[ச]
+351,Kodumanal,Kodumanal-TU-PU_351,2013,ZD21 150-155,RW,[pa]laiy [்ப]்லய்
+353,Kodumanal,Kodumanal-TU-PU_353,2013,ZD21 155-160,RW,viraṉ விென்
+354,Kodumanal,Kodumanal-TU-PU_354,2013,ZD21 155-160,BRW,naṉ நன்
+355,Kodumanal,Kodumanal-TU-PU_355,2013,ZD21 155-160,BRW,..[na] ..[ந]
+356,Kodumanal,Kodumanal-TU-PU_356,2013,ZD21 180-185,BRW,[pa] [்ப]
+357,Kodumanal,Kodumanal-TU-PU_357,2013,ZD21 180-185,RCBRW,kā [ḻa] கா [ழ]
+358,Kodumanal,Kodumanal-TU-PU_358,2013,ZD21 180-185,RCBRW,ṉ ன்
+359,Kodumanal,Kodumanal-TU-PU_359,2013,ZD21 188-195,BRW,ta. த.
+360,Kodumanal,Kodumanal-TU-PU_360,2013,ZE20 20-25,BRW,ṉ ūvi. ன் ஊவி.
+361,Kodumanal,Kodumanal-TU-PU_361,2013,ZE20 30-35,BRW,.tava[rai]y .தவ[்ெ]ய்
+362,Kodumanal,Kodumanal-TU-PU_362,2013,ZE20 30-35,BRW,ta ya[ṇ] த ய[ண]
+363,Kodumanal,Kodumanal-TU-PU_363,2013,ZE20 45-50,BRW,ta.. த..
+364,Kodumanal,Kodumanal-TU-PU_364,2013,ZE20 75-80,BRW,[ma]. [ம].
+365,Kodumanal,Kodumanal-TU-PU_365,2013,ZE20 95-100,BRW,[ka]. [க].
+366,Kodumanal,Kodumanal-TU-PU_366,2013,ZE20 95-100,BRW,.ṉ.ṉi .ன்.னி
+367,Kodumanal,Kodumanal-TU-PU_367,2013,ZE20 95-100,RSW,[tā][ṉ] [தா][ன்]
+368,Kodumanal,Kodumanal-TU-PU_368,2013,ZE20 95-100,BRW,tāvaṉ ni தாவன் நி
+369,Kodumanal,Kodumanal-TU-PU_369,2013,ZE20 95-100,BW,[ta] [த]
+370,Kodumanal,Kodumanal-TU-PU_370,2013,ZE20 100-105,RSW,ta[ma] த[ம]
+371,Kodumanal,Kodumanal-TU-PU_371,2013,ZE20 100-105,BRW,makarpay மகர்்பய்
+372,Kodumanal,Kodumanal-TU-PU_372,2013,ZE20 130-135,BRW,laṟaiy cōṟai ல்றய் வசா்ற
+373,Kodumanal,Kodumanal-TU-PU_373,2013,ZE20 135-140,BRW,[rai] [்ெ]
+374,Kodumanal,Kodumanal-TU-PU_374,2013,ZE20 135-140,BRW,[ri] a[ṉ] [ாி] அ[ன்]
+375,Kodumanal,Kodumanal-TU-PU_375,2013,ZE20 150-155,BRW,[ḻ] kā [ழ்] கா
+376,Kodumanal,Kodumanal-TU-PU_376,2013,ZE20 150-155,RW,? ?
+377,Kodumanal,Kodumanal-TU-PU_377,2013,ZE20 170-175,BRW,ta த
+378,Kodumanal,Kodumanal-TU-PU_378,2013,ZE20,BRW,ka[pa] க[்ப]
+379,Kodumanal,Kodumanal-TU-PU_379,2013,ZE21 15-20,RCBRW,taṉ தன்
+380,Kodumanal,Kodumanal-TU-PU_380,2013,ZE21 40-45,BRW,saṭaata[ṉ] ஸடஅத[ன்]
+381,Kodumanal,Kodumanal-TU-PU_381,2013,ZE21 55-60,BRW,[taṉ]. [தன்].
+382,Kodumanal,Kodumanal-TU-PU_382,2013,ZE21 55-60,BRW,[ta]. [த].
+383,Kodumanal,Kodumanal-TU-PU_383,2013,ZE21 70-75,BSW,[taṉ] [தன்]
+384,Kodumanal,Kodumanal-TU-PU_384,2013,ZE21 70-75,BRW,kōṇ. வகாண.
+385,Kodumanal,Kodumanal-TU-PU_385,2013,ZE21 70-75,BRW,nē வந
+386,Kodumanal,Kodumanal-TU-PU_386,2013,ZE21 70-75,BRW,[ma]ta[ṉ] [ம]த[ன்]
+387,Kodumanal,Kodumanal-TU-PU_387,2013,ZE21 70-75,BRW,[ya] [ய]
+388,Kodumanal,Kodumanal-TU-PU_388,2013,ZE21 80-85,BRW,ēkaṉ ஏகன்
+389,Kodumanal,Kodumanal-TU-PU_389,2013,ZE21 85-90,BRW,[ma] ta [ம] த
+390,Kodumanal,Kodumanal-TU-PU_390,2013,ZE21 140-145,BRW,yaṉ யன்
+391,Kodumanal,Kodumanal-TU-PU_391,2013,ZE9 35-40,BRW,.ti[ṉ]. .தி[ன்].
+392,Kodumanal,Kodumanal-TU-PU_392,2013,ZF10 25-30,RSW,[ṟa]m ava [ற]ம அவ
+393,Kodumanal,Kodumanal-TU-PU_393,2013,ZF10 30-35,BRW,sā[ta] ஸா[த]
+394,Kodumanal,Kodumanal-TU-PU_394,2013,ZF10 30-35,BRW,ati[ṉ] அதி[ன்]
+395,Kodumanal,Kodumanal-TU-PU_395,2013,ZF10 35-40,RCBRW,..sī[ṉ] ..ஸீ[ன்]
+396,Kodumanal,Kodumanal-TU-PU_396,2013,ZF10 50-55,RCBRW,ta த
+397,Kodumanal,Kodumanal-TU-PU_397,2013,ZF10 60-65,RCBRW,n ந்
+398,Kodumanal,Kodumanal-TU-PU_398,2013,ZF10 65-70,BRW,.[ta] .[த]
+399,Kodumanal,Kodumanal-TU-PU_399,2013,ZF10 70-75,BRW,ṉ# ன்#
+400,Kodumanal,Kodumanal-TU-PU_400,2013,ZF10 80-85,BRW,.[ra] .[ெ]
+401,Kodumanal,Kodumanal-TU-PU_401,2013,ZF10 95-100,BRW,[ā] [ஆ]
+402,Kodumanal,Kodumanal-TU-PU_402,2013,ZF10 95-100,BRW,[ḷa] [ள]
+403,Kodumanal,Kodumanal-TU-PU_403,2013,ZF10 95-100,BRW,.ta. .த.
+404,Kodumanal,Kodumanal-TU-PU_404,2013,ZF10 95-100,BRW,taṉ தன்
+405,Kodumanal,Kodumanal-TU-PU_405,2013,ZF10 100-105,RW,[ti]ssa[ṉ] [தி]ஸஸ[ன்]
+406,Kodumanal,Kodumanal-TU-PU_406,2013,ZF10 105-110,BRW,…sa …ஸ
+407,Kodumanal,Kodumanal-TU-PU_407,2013,ZF21 75-80,BRW,.[ṉ] .[ன்]
+408,Kodumanal,Kodumanal-TU-PU_408,2013,ZF21 75-80,BRW,ca[m] ச[ம]
+409,Kodumanal,Kodumanal-TU-PU_409,2013,ZF21 75-80,RW,[ṉ] [ன்]
+410,Kodumanal,Kodumanal-TU-PU_410,2013,ZF8 0-15,RCBRW,[m] [ம]
+411,Kodumanal,Kodumanal-TU-PU_411,2013,ZF8 15-20,RW,sa[nā] ஸ[நா]
+412,Kodumanal,Kodumanal-TU-PU_412,2013,ZF8 20-25,BRW,vu வு
+413,Kodumanal,Kodumanal-TU-PU_413,2013,ZF8 20-25,RW,[ca] [ச]
+414,Kodumanal,Kodumanal-TU-PU_414,2013,ZF8 20-25,BRW,[va] [வ]
+415,Kodumanal,Kodumanal-TU-PU_415,2013,ZF8 20-25,RCBRW,.[pa] .[்ப]
+416,Kodumanal,Kodumanal-TU-PU_416,2013,ZF8 20-25,RCBRW,santai ஸந்்த
+417,Kodumanal,Kodumanal-TU-PU_417,2013,ZF8 20-25,RCBRW,[paṉ] [்பன்]
+418,Kodumanal,Kodumanal-TU-PU_418,2013,ZF8 20-25,BRW,.pa. .்ப.
+419,Kodumanal,Kodumanal-TU-PU_419,2013,ZF8 25-30,BRW,[sa] [ஸ]
+420,Kodumanal,Kodumanal-TU-PU_420,2013,ZF8 25-30,RCBRW,Ka[ṉ] க[ன்]
+421,Kodumanal,Kodumanal-TU-PU_421,2013,ZF8 25-30,BRW,Māsa[pa] மாஸ[்ப]
+422,Kodumanal,Kodumanal-TU-PU_422,2013,ZF8 25-30,RCBRW,Ta[ṉ] த[ன்]
+423,Kodumanal,Kodumanal-TU-PU_423,2013,ZF8 25-30,BRW,[tā] [தா]
+424,Kodumanal,Kodumanal-TU-PU_424,2013,ZF8 35-40,RCBRW,pamā. ்பமா.
+425,Kodumanal,Kodumanal-TU-PU_425,2013,ZF8 35-40,BRW,pa ்பமா.
+426,Kodumanal,Kodumanal-TU-PU_426,2013,ZF8 35-40,RW,.ta. .த.
+427,Kodumanal,Kodumanal-TU-PU_427,2013,ZF8 35-40,BRW,.ma. .ம.
+428,Kodumanal,Kodumanal-TU-PU_428,2013,ZF8 35-40,BRW,kuvira. குவிெ.
+429,Kodumanal,Kodumanal-TU-PU_429,2013,ZF8 40-45,RCBRW,ntai ந்்த
+430,Kodumanal,Kodumanal-TU-PU_430,2013,ZF8 40-45,BRW,tisasaṉ திஸஸன்
+431,Kodumanal,Kodumanal-TU-PU_431,2013,ZF8 40-45,BSW,masā மஸா
+432,Kodumanal,Kodumanal-TU-PU_432,2013,ZF8 40-45,RCBRW,.ri[ya] .ாி[ய]
+433,Kodumanal,Kodumanal-TU-PU_433,2013,ZF8 40-45,BRW,atintai அதிந்்த
+434,Kodumanal,Kodumanal-TU-PU_434,2013,ZF8 45-50,RCBRW,[p] pākaṉ [ப்] ்பாகன்
+435,Kodumanal,Kodumanal-TU-PU_435,2013,ZF8 45-50,RW,manaṉ மநன்
+436,Kodumanal,Kodumanal-TU-PU_436,2013,ZF8 50-55,BRW,tisa திஸ
+437,Kodumanal,Kodumanal-TU-PU_437,2013,ZF8 50-55,BW,[sa]ntai vēḷi [ஸ]ந்்த வவளி
+438,Kodumanal,Kodumanal-TU-PU_438,2013,ZF8 50-55,BRW,.tai[sa] .்த[ஸ]
+439,Kodumanal,Kodumanal-TU-PU_439,2013,ZF8 50-55,BRW,ati அதி
+440,Kodumanal,Kodumanal-TU-PU_440,2013,ZF8 50-55,RCBRW,santai [vē] ஸந்்த [வவ]
+441,Kodumanal,Kodumanal-TU-PU_441,2013,ZF8 50-55,BRW,va வ
+442,Kodumanal,Kodumanal-TU-PU_442,2013,ZF8 50-55,RCBRW,[ve]ḷi [வவ]ளி
+443,Kodumanal,Kodumanal-TU-PU_443,2013,ZF8 50-55,BW,[mas] [மஸ]
+444,Kodumanal,Kodumanal-TU-PU_444,2013,ZF8 50-55,BRW,.[mā].. .[மா]..
+445,Kodumanal,Kodumanal-TU-PU_445,2013,ZF8 50-55,BRW,pākaṉ ்பாகன்
+446,Kodumanal,Kodumanal-TU-PU_446,2013,ZF8 55-60,BRW,.n. .ந்.
+447,Kodumanal,Kodumanal-TU-PU_447,2013,ZF8 55-60,BRW,..ṉ ..ன்
+448,Kodumanal,Kodumanal-TU-PU_448,2013,ZF8 55-60,RCBRW,[p] paka [ப்] ்பக
+449,Kodumanal,Kodumanal-TU-PU_449,2013,ZF8 60-65,BRW,saṉ [ca] ஸன் [ச]
+450,Kodumanal,Kodumanal-TU-PU_450,2013,ZF8 65-70,RCBRW,[ta]ṉ [த]ன்
+451,Kodumanal,Kodumanal-TU-PU_451,2013,ZF8 70-75,BRW,yaṉ யன்
+452,Kodumanal,Kodumanal-TU-PU_452,2013,ZF8 75-80,RCBRW,ṉ a[ta] ன் அ[த]
+453,Kodumanal,Kodumanal-TU-PU_453,2013,ZF8 80-85,RW,māra மாெ
+454,Kodumanal,Kodumanal-TU-PU_454,2013,ZF8 95-100,RW,ṇā ணா
+455,Kodumanal,Kodumanal-TU-PU_455,2013,ZF8 100-105,RCBRW,[ca]mpaṉ [ச]ம்பன்
+456,Kodumanal,Kodumanal-TU-PU_456,2013,ZF8 100-105,BRW,māsa[pa] மாஸ[்ப]
+457,Kodumanal,Kodumanal-TU-PU_457,2013,ZF8 110-115,BRW,nāriytai. நாாிய்்த.
+458,Kodumanal,Kodumanal-TU-PU_458,2013,ZF8 110-115,RCBRW,.paṉ [va] .்பன் [வ]
+459,Kodumanal,Kodumanal-TU-PU_459,2013,ZF8 110-115,RCBRW,[ṉ] [ன்]
+460,Kodumanal,Kodumanal-TU-PU_460,2013,ZF8 110-115,BRW,[va] [வ]
+461,Kodumanal,Kodumanal-TU-PU_461,2013,ZF8 110-115,RW,.[ca] .[ச]
+462,Kodumanal,Kodumanal-TU-PU_462,2013,ZF8 110-115,RCBRW,[ansa]. [அந்ஸ].
+463,Kodumanal,Kodumanal-TU-PU_463,2013,ZF8 110-115,BRW,[a] [அ]
+464,Kodumanal,Kodumanal-TU-PU_464,2013,ZF8 110-115,BRW,.sō .வஸா
+465,Kodumanal,Kodumanal-TU-PU_465,2013,ZF8 110-115,RCBRW,[ta ka] [த க]
+466,Kodumanal,Kodumanal-TU-PU_466,2013,ZF8 110-115,BRW,[ṇ] ṭā. [ண] டா.
+467,Kodumanal,Kodumanal-TU-PU_467,2013,ZF8 110-115,BRW,kuviraṉ குவிென்
+468,Kodumanal,Kodumanal-TU-PU_468,2013,ZF8 120-125,BRW,saṇātiṉa[ṉ] ஸணாதின[ன்]
+469,Kodumanal,Kodumanal-TU-PU_469,2013,ZF8 100 Pit-,RCBRW,.sn .ஸந்
+470,Kodumanal,Kodumanal-TU-PU_470,2013,ZF8 100 Pit-,RCBRW,sutanmē ஸுதந்வம
+471,Kodumanal,Kodumanal-TU-PU_471,2013,ZF8 100 Pit-,BRW,nīṭu[tā] நீடு[தா]
+472,Kodumanal,Kodumanal-TU-PU_472,2013,ZF8 100 Pit-,BRW,.sā. .ஸா.
+473,Kodumanal,Kodumanal-TU-PU_473,2013,ZF8 100 Pit-,RW,ata அத
+474,Kodumanal,Kodumanal-TU-PU_474,2013,ZF9,BW,ra[ma] ெ[ம]
+475,Kodumanal,Kodumanal-TU-PU_475,2013,ZF9 20-25,RCBRW,māsā மாஸா
+476,Kodumanal,Kodumanal-TU-PU_476,2013,ZF9 30-35,RCBRW,[paya] [்பய]
+477,Kodumanal,Kodumanal-TU-PU_477,2013,ZF9 35-40,BRW,[ḻa] y [ழ] ய்
+478,Kodumanal,Kodumanal-TU-PU_478,2013,ZF9 35-40,RCBRW,.tin. .திந்.
+479,Kodumanal,Kodumanal-TU-PU_479,2013,ZF9 35-40,RCBRW,.paṉ. .்பன்.
+480,Kodumanal,Kodumanal-TU-PU_480,2013,ZF9 45-50,BSW,[ka] [ta] [க] [த]
+481,Kodumanal,Kodumanal-TU-PU_481,2013,ZF9 65-70,BRW,ra r ெ ர்
+482,Kodumanal,Kodumanal-TU-PU_482,2013,ZF9 65-70,BSW, [ta]. [த].
+483,Kodumanal,Kodumanal-TU-PU_483,2013,ZF9 65-70,RCBRW,[ku] viraṉ [கு] விென்
+484,Kodumanal,Kodumanal-TU-PU_484,2013,ZF9 65-70,RSW,[ta]ṉ [த]ன்
+485,Kodumanal,Kodumanal-TU-PU_485,2013,ZF9 65-70,BRW,[ṉ] [ன்]
+486,Kodumanal,Kodumanal-TU-PU_486,2013,ZF9 65-70,BRW,[pa] [்ப]
+487,Kodumanal,Kodumanal-TU-PU_487,2013,ZF9 75-80,BRW,ṉ ன்
+488,Kodumanal,Kodumanal-TU-PU_488,2013,ZF9 80-85,BRW,.ma. .ம.
+489,Kodumanal,Kodumanal-TU-PU_489,2013,ZF9 100-105,RCBRW,[n]tai ti [ந்]்த தி
+490,Kodumanal,Kodumanal-TU-PU_490,2013,ZF9 105-115,RCBRW,cam சம
+491,Kodumanal,Kodumanal-TU-PU_491,2012,ZD10 20-25,BRW,va வ
+492,Kodumanal,Kodumanal-TU-PU_492,2012,ZE9 42278,BRW,va வ
+493,Kodumanal,Kodumanal-TU-PU_493,2012,ZE9 42278,BRW,[ṇa .ṉ] [ண.ன்]
+494,Kodumanal,Kodumanal-TU-PU_494,2012,ZE9 42278,RCBRW,sa ஸ
+495,Kodumanal,Kodumanal-TU-PU_495,2012,ZE9 25-30,RCRW,[ṉ] [ன்]
+496,Kodumanal,Kodumanal-TU-PU_496,2012,ZE9 40-45,BRW,.[ṉ]. .[ன்]
+497,Kodumanal,Kodumanal-TU-PU_497,2012,ZE9 40-45,BRW,ta த
+498,Kodumanal,Kodumanal-TU-PU_498,2012,ZE9 70-75,BRW,.[nta]. .[ன் த]
+499,Kodumanal,Kodumanal-TU-PU_499,2012,ZE9 95-100,RSW,nāka நாக
+500,Kodumanal,Kodumanal-TU-PU_500,2012,ZE10 35-40,RCBRW,[ṉ] [ன்]
+501,Kodumanal,Kodumanal-TU-PU_501,2012,ZE10 40-45,RW,[vi] [வி]
+502,Kodumanal,Kodumanal-TU-PU_502,2012,ZE10 45-50,BRW,[sa] [ஸ]
+503,Kodumanal,Kodumanal-TU-PU_503,2012,ZE10 45-50,BRW,[va] [வ]
+504,Kodumanal,Kodumanal-TU-PU_504,2012,ZE10 50-55,BRW,[vaṉ] [வன்]
+505,Kodumanal,Kodumanal-TU-PU_505,2012,ZE10 60-65,BRW,[sa] [ஸ]
+506,Kodumanal,Kodumanal-TU-PU_506,2012,ZE10 65-70,BRW,[va] [வ]
+510,Kodumanal,Kodumanal-TU-PU_510,1998,KML 9 165-170,BRW,[a] [அ]
+511,Kodumanal,Kodumanal-TU-PU_511,1998,KML 9 125-130,RCBRW,.[mu ṉ] [.முன]
+512,Kodumanal,Kodumanal-TU-PU_512,1998,KML 10 120-125,BRW,[ṉ] tā [ṭa] [ன்]த[ட]
+513,Kodumanal,Kodumanal-TU-PU_513,1998,KML C1 120-125,RCBRW,ḷā ta ளா த
+514,Kodumanal,Kodumanal-TU-PU_514,1998,KML 8 140-145,RCBRW,Vē . வவ
+515,Kodumanal,Kodumanal-TU-PU_515,1998,KML 9 130-135,BRW,ṉ ata ன் அத
+516,Kodumanal,Kodumanal-TU-PU_516,1998,KML 8 100-105,BSW,a ta [ṭa] அத[ட]
+517,Kodumanal,Kodumanal-TU-PU_517,1998,KML 9 140-145,RW,sa ஸ
+518,Kodumanal,Kodumanal-TU-PU_518,1998,KML 12 35-40,RSW,ṉ* a su . ன் * அஸு
+519,Kodumanal,Kodumanal-TU-PU_519,1997,KML C1 140-145,BRW,[ne y ni] [வநய்நி]
+520,Kodumanal,Kodumanal-TU-PU_520,1997,KML C2 80-85,BRW,tā tai தா்த
+521,Kodumanal,Kodumanal-TU-PU_521,1998,KML 7 180-185,BRW,[pa n] su ma na ṉ [்பன்] ஸுமநன்
+522,Kodumanal,Kodumanal-TU-PU_522,1998,KML 10 70-75,RCBRW,ṉ a ta ṉ ன் அதன்
+523,Kodumanal,Kodumanal-TU-PU_523,1997,KML B2 85-90,RSBRW,. ma ka ṉ . மகன்
+524,Kodumanal,Kodumanal-TU-PU_524,1997,KML B2 105-110,BRW,[n] ti ṉai [ந்]தி்ன
+525,Kodumanal,Kodumanal-TU-PU_525,1997,KML C2 105-110,RCBRW,ta . y sa . . தய் ஸ
+526,Kodumanal,Kodumanal-TU-PU_526,1997,KML C1 75-80,BRW,rī [ḻ] ாீ[ழ]
+527,Kodumanal,Kodumanal-TU-PU_527,1997,KML C2 125-130,RCBRW,ta va. த வ
+528,Kodumanal,Kodumanal-TU-PU_528,1998,KML 9 80-85,BRW,ṉa . [ன்] .
+529,Kodumanal,Kodumanal-TU-PU_529,1998,KML 8 30-35,BSW,nā ṉ னான்
+530,Kodumanal,Kodumanal-TU-PU_530,1998,KML 8 55-60,BSW,ḷā . ளா
